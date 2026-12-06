@@ -1,0 +1,13 @@
+/*
+RTL Stylesheet for Arka Beauty Studio WordPress Theme
+*/
+body,
+html {
+  direction: rtl;
+  unicode-bidi: embed;
+}
+
+.elementor-editor-active .arka-header-slot,
+.elementor-editor-active .arka-footer-slot {
+  min-height: 60px;
+}

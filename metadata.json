@@ -1,0 +1,6 @@
+{
+  "name": "آرکا بیوتی | فروشگاه تخصصی لوازم آرایشی و مراقبت پوست",
+  "description": "فروشگاه آنلاین تخصصی لوازم آرایشی، مراقبت پوست، عطر و ابزار میکاپ آرکا با ضمانت اصالت کالا و ارسال به سراسر ایران",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

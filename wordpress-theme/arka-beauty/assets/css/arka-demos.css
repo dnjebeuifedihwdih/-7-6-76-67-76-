@@ -1,0 +1,2169 @@
+/**
+ * Arka Beauty Studio — Full Pixel-Accurate Demo Stylesheets (Demo 1, Demo 2, Demo 3)
+ * Neutralizes Elementor & WooCommerce image/container overrides + exact RTL visual parity.
+ */
+
+:root {
+    --arka-bg: #F7F6F3;
+    --arka-surface: #FFFFFF;
+    --arka-text: #171614;
+    --arka-muted: #66635D;
+    --arka-accent: #C81E3D;
+    --arka-accent-deep: #171614;
+    --arka-border: rgba(23, 22, 20, 0.08);
+    --arka-radius: 20px;
+    --arka-font: 'Vazirmatn', 'Estedad', Tahoma, sans-serif;
+}
+
+body.arka-active-demo1 {
+    --arka-bg: #F7F6F3;
+    --arka-surface: #FFFFFF;
+    --arka-text: #171614;
+    --arka-muted: #66635D;
+    --arka-accent: #C81E3D;
+    --arka-accent-deep: #171614;
+    --arka-border: rgba(23, 22, 20, 0.08);
+    --arka-radius: 20px;
+    --arka-font: 'Vazirmatn', 'Rubik', Tahoma, sans-serif;
+}
+
+body.arka-active-demo2 {
+    --arka-bg: #F8F8FA;
+    --arka-surface: #FFFFFF;
+    --arka-text: #1E1B24;
+    --arka-muted: #544E5C;
+    --arka-accent: #E11D6C;
+    --arka-accent-deep: #4D0A35;
+    --arka-border: rgba(30, 27, 36, 0.08);
+    --arka-radius: 24px;
+    --arka-font: 'Rubik', 'Baloo Bhaijaan 2', 'Vazirmatn', Tahoma, sans-serif;
+}
+
+body.arka-active-demo2.d2-dark {
+    --arka-bg: #111015;
+    --arka-surface: #1D1B24;
+    --arka-text: #F8F5F7;
+    --arka-muted: #D2CAD0;
+    --arka-accent: #E61E6E;
+    --arka-accent-deep: #3B0827;
+    --arka-border: rgba(255, 255, 255, 0.12);
+}
+
+body.arka-active-demo3 {
+    --arka-bg: #FAFAFA;
+    --arka-surface: rgba(255, 255, 255, 0.92);
+    --arka-text: #1E141B;
+    --arka-muted: #64505D;
+    --arka-accent: #B8156B;
+    --arka-accent-deep: #7D0D4A;
+    --arka-border: rgba(184, 21, 107, 0.12);
+    --arka-radius: 24px;
+    --arka-font: 'Baloo Bhaijaan 2', 'Rubik', 'Vazirmatn', Tahoma, sans-serif;
+}
+
+html, body.arka-rtl-store {
+    background-color: var(--arka-bg) !important;
+    color: var(--arka-text);
+    font-family: var(--arka-font);
+    margin: 0;
+    padding: 0;
+    direction: rtl;
+    overflow-x: hidden;
+    -webkit-font-smoothing: antialiased;
+}
+
+/* Neutralize Elementor default narrow containers, padding, & .elementor img {height:auto} */
+.arka-site-shell .elementor-section .elementor-container,
+.arka-site-shell .elementor-section.elementor-section-boxed > .elementor-container {
+    max-width: 100% !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+}
+
+.arka-site-shell .elementor-column-gap-default > .elementor-column > .elementor-element-populated,
+.arka-site-shell .elementor-element.elementor-column > .elementor-element-populated,
+.arka-site-shell .elementor-widget-wrap {
+    padding: 0 !important;
+}
+
+.arka-site-shell .elementor-widget:not(:last-child) {
+    margin-bottom: 0 !important;
+}
+
+.arka-site-shell .elementor img.arka-hero-bg-img,
+.arka-site-shell .elementor .arka-prod-thumb img,
+.arka-site-shell .elementor .arka-tilted-media img,
+.arka-site-shell .elementor .arka-cat-disc-img img,
+.arka-site-shell .elementor .arka-story-inner img,
+.arka-site-shell .elementor .arka-journal-thumb img,
+.arka-site-shell .elementor .arka-bundle-media img,
+.arka-site-shell .elementor .arka-ugc-tile img,
+.arka-site-shell .elementor .arka-texture-img img,
+.arka-site-shell .elementor .arka-fragrance-img img,
+.arka-site-shell .elementor .arka-dual-banner-card img,
+.arka-site-shell .elementor .arka-hero-side-card img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+}
+
+.arka-site-shell .elementor .arka-hero-side-card img {
+    width: 116px !important;
+    height: 116px !important;
+}
+
+.arka-site-shell .elementor .arka-dual-banner-card img {
+    width: 130px !important;
+    height: 130px !important;
+}
+
+.arka-site-shell .elementor .arka-trust-badge-imgbox img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+.arka-container {
+    width: 100%;
+    max-width: 1400px;
+    margin: 0 auto;
+    padding: 0 20px;
+    box-sizing: border-box;
+}
+
+.tabular-nums {
+    font-variant-numeric: tabular-nums;
+}
+
+/* ======================== HEADER & TOPBAR ======================== */
+.arka-topbar {
+    background: linear-gradient(270deg, #C41772, #A31260, #7D0D4A);
+    color: #fff;
+    font-size: 12px;
+    padding: 8px 0;
+    text-align: center;
+}
+
+body.arka-active-demo1 .arka-topbar {
+    background: #171614;
+}
+
+body.arka-active-demo2 .arka-topbar {
+    background: var(--arka-accent-deep);
+}
+
+.arka-topbar-inner {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.arka-topbar-chip {
+    background: #fff;
+    color: #4D0A35;
+    padding: 2px 10px;
+    border-radius: 999px;
+    font-weight: 800;
+    font-size: 11px;
+}
+
+.arka-header {
+    background: var(--arka-surface);
+    border-bottom: 1px solid var(--arka-border);
+    position: sticky;
+    top: 0;
+    z-index: 40;
+}
+
+.arka-header-glass {
+    background: rgba(255, 255, 255, 0.84) !important;
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    border-bottom: 1px solid rgba(184, 21, 107, 0.08);
+    box-shadow: 0 8px 24px -12px rgba(72, 9, 50, 0.1);
+}
+
+.arka-header-rounded {
+    margin: 12px auto 0;
+    max-width: 1360px;
+    border-radius: 28px;
+    background: rgba(255, 255, 255, 0.92);
+    backdrop-filter: blur(18px);
+    -webkit-backdrop-filter: blur(18px);
+    border: 1px solid var(--arka-border);
+    box-shadow: 0 12px 30px -12px rgba(225, 29, 108, 0.16);
+}
+
+body.d2-dark .arka-header-rounded {
+    background: rgba(26, 24, 32, 0.9);
+}
+
+.arka-hd-row1 {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px 0;
+}
+
+.arka-hd-brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    font-size: 24px;
+    font-weight: 900;
+    color: var(--arka-accent);
+    white-space: nowrap;
+}
+
+.arka-custom-logo-img {
+    height: 36px !important;
+    width: auto !important;
+    object-fit: contain !important;
+}
+
+.arka-hd-logo-dot {
+    width: 13px;
+    height: 13px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, var(--arka-accent), #F472B6);
+    display: inline-block;
+    flex-shrink: 0;
+}
+
+.arka-hd-search {
+    flex: 1;
+    max-width: 560px;
+    display: flex;
+    align-items: center;
+    background: rgba(0, 0, 0, 0.04);
+    border: 1px solid var(--arka-border);
+    border-radius: 14px;
+    padding: 3px;
+    overflow: hidden;
+}
+
+body.arka-active-demo2 .arka-hd-search {
+    border-radius: 999px;
+}
+
+body.d2-dark .arka-hd-search {
+    background: rgba(255, 255, 255, 0.08);
+}
+
+.arka-hd-search input {
+    flex: 1;
+    border: none !important;
+    background: transparent !important;
+    padding: 8px 14px;
+    font-family: inherit;
+    font-size: 13px;
+    color: var(--arka-text);
+    outline: none;
+}
+
+.arka-hd-search-btn {
+    border: none;
+    background: var(--arka-accent);
+    color: #fff;
+    padding: 9px 18px;
+    border-radius: 11px;
+    font-family: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+body.arka-active-demo2 .arka-hd-search-btn {
+    border-radius: 999px;
+}
+
+.arka-hd-actions {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
+}
+
+.arka-hd-btn-outline,
+.arka-btn-icon,
+.arka-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 8px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--arka-border);
+    background: transparent;
+    color: var(--arka-text);
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.arka-hd-cart-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: var(--arka-accent);
+    color: #fff !important;
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.arka-hd-badge {
+    background: rgba(255, 255, 255, 0.25);
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 11px;
+}
+
+.arka-hd-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 9px 0 11px;
+    border-top: 1px solid var(--arka-border);
+}
+
+.arka-hd-nav-list {
+    display: flex;
+    flex-wrap: wrap;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 20px;
+}
+
+.arka-hd-nav-list a {
+    text-decoration: none;
+    color: var(--arka-text);
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.arka-hd-nav-list a:hover {
+    color: var(--arka-accent);
+}
+
+.arka-hd-hotline {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--arka-accent);
+}
+
+/* ======================== UNBOXED CIRCULAR STORIES ======================== */
+.arka-stories-section {
+    padding: 18px 0 8px;
+    background: transparent;
+}
+
+.arka-stories-bar {
+    display: flex;
+    align-items: flex-start;
+    gap: 18px;
+    overflow-x: auto;
+    padding: 4px 2px 8px;
+    scrollbar-width: none;
+}
+
+.arka-stories-bar::-webkit-scrollbar {
+    display: none;
+}
+
+.arka-story-btn {
+    background: transparent !important;
+    border: none !important;
+    padding: 0 !important;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    flex-shrink: 0;
+    width: 84px;
+}
+
+.arka-story-ring {
+    width: 78px;
+    height: 78px;
+    border-radius: 999px;
+    padding: 3px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: transform 0.22s ease;
+    flex-shrink: 0;
+}
+
+.arka-story-btn:hover .arka-story-ring {
+    transform: translateY(-2px) scale(1.04);
+}
+
+.arka-story-inner {
+    width: 100%;
+    height: 100%;
+    border-radius: 999px;
+    border: 2.5px solid #fff;
+    overflow: hidden;
+    background: #fff;
+    display: block;
+}
+
+.arka-story-inner img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    display: block !important;
+    border-radius: 999px !important;
+}
+
+.arka-story-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--arka-text);
+    text-align: center;
+    line-height: 1.4;
+}
+
+/* ======================== HERO & SPLIT BANNERS ======================== */
+.arka-hero-section {
+    padding: 14px 0 24px;
+}
+
+.arka-hero-split-grid {
+    display: grid;
+    grid-template-columns: 1.9fr 1fr;
+    gap: 16px;
+    align-items: stretch;
+}
+
+.arka-hero-main-card {
+    position: relative;
+    height: 430px;
+    min-height: 430px;
+    border-radius: 26px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    padding: 38px;
+    background: #F6EFF7;
+    border: 1px solid #fff;
+    box-shadow: 0 12px 30px -12px rgba(72, 9, 50, 0.14);
+    box-sizing: border-box;
+}
+
+body.arka-active-demo1 .arka-hero-main-card {
+    height: 490px;
+    min-height: 490px;
+    background: #171614;
+}
+
+.arka-hero-bg-img {
+    position: absolute !important;
+    top: 0 !important;
+    right: 0 !important;
+    bottom: 0 !important;
+    left: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+    z-index: 0;
+}
+
+.arka-hero-scrim {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(270deg, rgba(255, 255, 255, 0.92) 0%, rgba(255, 255, 255, 0.56) 55%, rgba(255, 255, 255, 0.08) 100%);
+    z-index: 1;
+}
+
+body.arka-active-demo1 .arka-hero-scrim {
+    background: linear-gradient(270deg, rgba(0, 0, 0, 0.84) 0%, rgba(0, 0, 0, 0.45) 55%, rgba(0, 0, 0, 0.15) 100%);
+}
+
+.arka-hero-content {
+    position: relative;
+    z-index: 2;
+    max-width: 470px;
+    color: #1E141B;
+}
+
+body.arka-active-demo1 .arka-hero-content {
+    color: #fff;
+}
+
+.arka-hero-kicker {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(12px);
+    color: var(--arka-accent);
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 12px;
+}
+
+body.arka-active-demo1 .arka-hero-kicker {
+    background: rgba(255, 255, 255, 0.16);
+    color: #F4C4CC;
+}
+
+.arka-hero-title {
+    margin: 0 0 12px;
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: 900;
+    line-height: 1.25;
+}
+
+.arka-hero-subtitle {
+    margin: 0 0 20px;
+    font-size: 14px;
+    line-height: 1.75;
+    opacity: 0.9;
+}
+
+.arka-hero-cta,
+.arka-btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: var(--arka-accent);
+    color: #fff !important;
+    padding: 12px 24px;
+    border-radius: 14px;
+    border: none;
+    text-decoration: none;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    cursor: pointer;
+}
+
+body.arka-active-demo1 .arka-hero-cta,
+body.arka-active-demo2 .arka-hero-cta {
+    border-radius: 999px;
+}
+
+.arka-hero-side-stack {
+    display: grid;
+    grid-template-rows: 1fr 1fr;
+    gap: 16px;
+}
+
+.arka-hero-side-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 20px 22px;
+    border-radius: 24px;
+    text-decoration: none;
+    color: #0F172A;
+    border: 1px solid #fff;
+    box-shadow: 0 6px 20px -10px rgba(0, 0, 0, 0.08);
+    overflow: hidden;
+    min-height: 195px;
+    box-sizing: border-box;
+}
+
+.arka-side-sky { background: linear-gradient(270deg, #E0F2FE 0%, #BAE6FD 50%, #7DD3FC 100%); }
+.arka-side-mint { background: linear-gradient(270deg, #D1FAE5 0%, #99F6E4 50%, #5EEAD4 100%); }
+.arka-side-rose { background: linear-gradient(270deg, #FCE7F3 0%, #FBCFE8 55%, #F9A8D4 100%); }
+
+.arka-hero-side-card span {
+    font-size: 11px;
+    font-weight: 800;
+    color: #0369A1;
+}
+
+.arka-side-mint span { color: #0F766E; }
+
+.arka-hero-side-card h3 {
+    margin: 6px 0 12px;
+    font-size: 17px;
+    font-weight: 900;
+    line-height: 1.4;
+}
+
+.arka-side-pill {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.9);
+    color: #0F172A !important;
+    padding: 6px 14px;
+    border-radius: 10px;
+    font-size: 11px;
+    font-weight: 800;
+}
+
+.arka-hero-side-card img {
+    width: 116px !important;
+    height: 116px !important;
+    max-width: none !important;
+    flex-shrink: 0 !important;
+    object-fit: cover !important;
+    border-radius: 18px !important;
+    border: 1px solid #fff;
+    display: block !important;
+}
+
+/* ======================== COUPON & SPECIAL OFF ======================== */
+.arka-d2-gift-banner {
+    background: linear-gradient(270deg, #FB5698 0%, #E92373 50%, #C8125B 100%);
+    color: #fff;
+    border-radius: 24px;
+    padding: 22px 28px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin: 10px 0 18px;
+    box-shadow: 0 14px 30px -12px rgba(225, 29, 108, 0.35);
+}
+
+.arka-d2-gift-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.22);
+    padding: 4px 12px;
+    border-radius: 999px;
+    font-size: 11px;
+    font-weight: 800;
+    margin-bottom: 8px;
+}
+
+.arka-d2-gift-copy h1,
+.arka-d2-gift-copy h2 {
+    margin: 0 0 6px;
+    font-size: 24px;
+    font-weight: 900;
+    color: #fff;
+}
+
+.arka-d2-gift-copy p {
+    margin: 0;
+    font-size: 13px;
+    color: #FCE7F3;
+}
+
+.arka-coupon-copy-btn {
+    background: #fff;
+    color: #C8125B;
+    border: none;
+    border-radius: 18px;
+    padding: 12px 22px;
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    font-family: inherit;
+}
+
+.arka-coupon-copy-btn strong { font-size: 18px; font-weight: 900; }
+.arka-coupon-copy-btn span { font-size: 10px; font-weight: 700; color: #7C7585; }
+
+/* Pink Off & Magenta Full Band */
+.arka-pinkoff-section { padding: 14px 0 24px; }
+
+.arka-pinkoff-curved_pink .arka-pinkoff-box {
+    background: linear-gradient(180deg, #EE2374 0%, #DE1A68 55%, #BF1157 100%);
+    border-radius: 32px;
+    padding: 24px;
+    color: #fff;
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+    box-shadow: 0 20px 36px -14px rgba(191, 17, 87, 0.4);
+}
+
+.arka-pinkoff-full_magenta {
+    background: linear-gradient(135deg, #B8156B 0%, #961057 60%, #7A0B45 100%);
+    padding: 30px 0;
+    color: #fff;
+}
+
+.arka-pinkoff-full_magenta .arka-pinkoff-box {
+    display: flex;
+    align-items: stretch;
+    gap: 20px;
+}
+
+.arka-pinkoff-aside {
+    width: 180px;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    gap: 16px;
+    color: #fff;
+}
+
+.arka-pinkoff-kicker { margin: 0; font-size: 12px; color: #FBCFE8; }
+.arka-pinkoff-aside h2 { margin: 4px 0 0; font-size: 28px; font-weight: 900; line-height: 1.25; color: #fff; }
+.arka-pinkoff-sub { margin: 4px 0 0; font-size: 11px; color: #FCE7F3; }
+
+.arka-pinkoff-all {
+    padding: 8px 16px;
+    border-radius: 999px;
+    background: #fff;
+    color: #B8156B !important;
+    font-size: 12px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.arka-pinkoff-strip {
+    flex: 1;
+    min-width: 0;
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding: 4px 2px 8px;
+}
+
+.arka-pinkoff-card {
+    width: 210px !important;
+    flex-shrink: 0 !important;
+}
+
+/* ======================== PRODUCTS & IMAGE FIXES ======================== */
+.arka-section-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    margin-bottom: 18px;
+}
+
+.arka-section-title {
+    margin: 0;
+    font-size: clamp(19px, 2.2vw, 24px);
+    font-weight: 900;
+    color: var(--arka-text);
+}
+
+.arka-section-sub {
+    margin: 4px 0 0;
+    font-size: 13px;
+    color: var(--arka-muted);
+}
+
+.arka-section-more {
+    text-decoration: none;
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--arka-accent);
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+}
+
+.arka-products-section { padding: 26px 0; }
+
+.arka-prod-mode-band_magenta {
+    background: linear-gradient(135deg, #B8156B 0%, #831843 100%);
+    color: #fff;
+    padding: 36px 0;
+}
+
+.arka-prod-mode-band_magenta .arka-section-title { color: #fff; }
+
+.arka-prod-mode-pink_off .arka-container {
+    background: linear-gradient(135deg, #EE2374 0%, #C8125B 100%);
+    border-radius: 30px;
+    padding: 26px;
+}
+
+.arka-prod-mode-pink_off .arka-section-title { color: #fff; }
+
+.arka-product-grid { display: grid; gap: 16px; }
+.arka-cols-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.arka-cols-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.arka-cols-4 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.arka-cols-5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+
+.arka-scroll-strip {
+    display: flex;
+    gap: 14px;
+    overflow-x: auto;
+    padding-bottom: 10px;
+}
+
+.arka-scroll-strip .arka-prod-card {
+    width: 225px;
+    flex-shrink: 0;
+}
+
+.arka-prod-card {
+    background: var(--arka-surface);
+    color: var(--arka-text);
+    border: 1px solid var(--arka-border);
+    border-radius: 20px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    list-style: none;
+    box-shadow: 0 6px 20px -12px rgba(30, 20, 27, 0.08);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.arka-prod-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 28px -14px rgba(0, 0, 0, 0.14);
+}
+
+/* CRITICAL IMAGE LOCK: Stops WordPress / Elementor height:auto squishing product cards */
+.arka-prod-thumb {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 220px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #FFFFFF;
+    flex-shrink: 0;
+}
+
+.arka-prod-thumb img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    display: block !important;
+    margin: 0 !important;
+}
+
+.arka-prod-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: var(--arka-accent);
+    color: #fff;
+    font-size: 10px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+    z-index: 2;
+}
+
+.arka-prod-body {
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    flex: 1;
+    justify-content: space-between;
+}
+
+.arka-prod-title {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 800;
+    line-height: 1.55;
+    min-height: 40px;
+}
+
+.arka-prod-title a { color: inherit; text-decoration: none; }
+
+.arka-prod-swatches { display: flex; gap: 6px; }
+
+.arka-swatch-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 999px;
+    border: 1px solid rgba(0, 0, 0, 0.16);
+    display: inline-block;
+}
+
+.arka-prod-price-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    padding-top: 8px;
+    border-top: 1px solid var(--arka-border);
+}
+
+.arka-prod-price { font-size: 13px; font-weight: 900; color: var(--arka-accent); }
+.arka-prod-price del { font-size: 11px; color: var(--arka-muted); font-weight: 500; display: block; }
+.arka-prod-price ins { text-decoration: none; }
+
+.arka-prod-btns { display: flex; gap: 6px; }
+
+.arka-quickview-btn,
+.arka-add-cart-btn {
+    border-radius: 999px;
+    padding: 6px 11px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 800;
+    cursor: pointer;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.arka-quickview-btn { border: 1px solid var(--arka-border); background: transparent; color: var(--arka-text); }
+.arka-add-cart-btn { border: none; background: var(--arka-accent); color: #fff !important; }
+
+/* ======================== QUICK ICONS, DISCOVERY, TRUST & BANNERS ======================== */
+.arka-quick-icons-section,
+.arka-cat-discovery-section,
+.arka-trust-strip-section,
+.arka-dual-promos-section,
+.arka-fragrance-section,
+.arka-countdown-section,
+.arka-brand-row-section,
+.arka-concerns-section,
+.arka-texture-section,
+.arka-brands-section,
+.arka-tilted-section,
+.arka-bundle-section,
+.arka-journal-section,
+.arka-reviews-section,
+.arka-faq-section,
+.arka-form-section,
+.arka-page-hero-section,
+.arka-vip-section {
+    padding: 22px 0;
+}
+
+.arka-quick-icons-grid {
+    display: grid;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
+    gap: 14px;
+    max-width: 960px;
+    margin: 0 auto;
+}
+
+.arka-quick-tile {
+    text-decoration: none;
+    color: var(--arka-text);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 8px;
+}
+
+.arka-quick-tile-img {
+    width: 72px;
+    height: 72px;
+    border-radius: 20px;
+    padding: 6px;
+    box-sizing: border-box;
+    border: 1px solid var(--arka-border);
+    overflow: hidden;
+    display: block;
+}
+
+.arka-quick-tile-img img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    border-radius: 14px !important;
+    display: block !important;
+}
+
+.arka-quick-tile-label { font-size: 12px; font-weight: 800; text-align: center; }
+
+.arka-cat-discovery-grid {
+    display: grid;
+    grid-template-columns: repeat(7, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.arka-cat-disc-card {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 18px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--arka-text);
+    display: flex;
+    flex-direction: column;
+}
+
+.arka-cat-disc-img {
+    position: relative;
+    width: 100%;
+    height: 120px;
+    aspect-ratio: 4 / 3;
+    overflow: hidden;
+}
+
+.arka-cat-disc-img img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+.arka-cat-disc-count {
+    position: absolute;
+    top: 8px;
+    left: 8px;
+    background: rgba(255, 255, 255, 0.92);
+    color: #171614;
+    padding: 2px 8px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 800;
+}
+
+.arka-cat-disc-body { padding: 10px; }
+.arka-cat-disc-body h3 { margin: 0 0 4px; font-size: 13px; font-weight: 800; }
+.arka-cat-disc-body p { margin: 0; font-size: 11px; color: var(--arka-muted); }
+
+.arka-trust-strip-wrap {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 20px;
+    padding: 18px 22px;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 16px;
+}
+
+.arka-trust-strip-item { display: flex; align-items: center; gap: 12px; }
+.arka-trust-icon-pill { padding: 8px 12px; border-radius: 999px; background: var(--arka-bg); font-size: 11px; font-weight: 900; flex-shrink: 0; }
+.arka-trust-strip-item strong { display: block; font-size: 13px; }
+.arka-trust-strip-item span { font-size: 11px; color: var(--arka-muted); }
+
+/* Dual & Mid Fragrance Banners */
+.arka-dual-promos-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+
+.arka-dual-banner-card {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 24px 26px;
+    border-radius: 26px;
+    color: #fff;
+    text-decoration: none;
+}
+
+.arka-dual-rose { background: linear-gradient(135deg, #EC4899 0%, #BE185D 100%); }
+.arka-dual-plum { background: linear-gradient(135deg, #9333EA 0%, #581C87 100%); }
+.arka-dual-copy h3 { margin: 0 0 8px; font-size: 20px; font-weight: 900; color: #fff; }
+.arka-dual-copy p { margin: 0 0 14px; font-size: 13px; opacity: 0.92; }
+.arka-dual-btn { display: inline-block; background: #fff; color: #9D174D; padding: 7px 16px; border-radius: 999px; font-size: 12px; font-weight: 800; }
+
+.arka-dual-banner-card img {
+    width: 130px !important;
+    height: 130px !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    border-radius: 20px !important;
+    flex-shrink: 0 !important;
+    display: block !important;
+}
+
+.arka-fragrance-banner {
+    background: linear-gradient(270deg, #E0F2FE 0%, #FCE7F3 60%, #F5F3FF 100%);
+    border-radius: 28px;
+    padding: 26px 32px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+    border: 1px solid var(--arka-border);
+}
+
+.arka-fragrance-copy h2 { margin: 0 0 8px; font-size: 24px; font-weight: 900; }
+.arka-fragrance-copy p { margin: 0 0 16px; font-size: 13px; color: var(--arka-muted); }
+
+.arka-fragrance-img {
+    width: 240px;
+    height: 150px;
+    border-radius: 20px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.arka-fragrance-img img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+/* Countdown, Brand Pill, Concerns & Texture Studio */
+.arka-countdown-box {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 22px;
+    padding: 20px 26px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.arka-countdown-digits { display: flex; align-items: center; gap: 8px; }
+.arka-cd-chip { background: var(--arka-bg); padding: 8px 14px; border-radius: 14px; text-align: center; }
+.arka-cd-chip b { display: block; font-size: 18px; color: var(--arka-accent); }
+.arka-cd-chip small { font-size: 10px; color: var(--arka-muted); }
+
+.arka-brand-pill-head {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 999px;
+    padding: 12px 24px;
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 18px;
+}
+
+.arka-brand-pill-kicker { font-size: 11px; color: var(--arka-accent); font-weight: 800; }
+.arka-brand-pill-latin { font-size: 13px; color: var(--arka-muted); font-weight: 700; }
+
+.arka-concerns-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.arka-concern-pill { background: var(--arka-surface); border: 1px solid var(--arka-border); border-radius: 18px; padding: 18px; text-decoration: none; color: var(--arka-text); display: flex; flex-direction: column; gap: 6px; }
+
+.arka-texture-card { background: var(--arka-surface); border: 1px solid var(--arka-border); border-radius: 20px; overflow: hidden; }
+.arka-texture-img { width: 100%; height: 210px; overflow: hidden; }
+.arka-texture-img img { width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important; display: block !important; }
+.arka-texture-body { padding: 16px; }
+.arka-texture-body h3 { margin: 0 0 6px; font-size: 15px; }
+.arka-texture-body p { margin: 0; font-size: 12px; color: var(--arka-muted); }
+
+.arka-shop-toolbar {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 18px;
+    padding: 14px 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px;
+}
+
+.arka-shop-pills { display: flex; flex-wrap: wrap; gap: 8px; }
+.arka-shop-pill { padding: 6px 14px; border-radius: 999px; border: 1px solid var(--arka-border); text-decoration: none; color: var(--arka-text); font-size: 12px; font-weight: 700; }
+.arka-shop-pill.is-active { background: var(--arka-accent); color: #fff !important; border-color: transparent; }
+
+.arka-brands-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+.arka-brand-tile { background: var(--arka-surface); border: 1px solid var(--arka-border); border-radius: 18px; padding: 16px 12px; text-align: center; text-decoration: none; color: var(--arka-text); display: flex; flex-direction: column; gap: 4px; }
+.arka-brand-en { font-size: 14px; font-weight: 900; }
+.arka-brand-fa { font-size: 12px; color: var(--arka-muted); font-weight: 600; }
+
+/* ======================== TILTED CARDS & STUDIO PORTRAITS ======================== */
+.arka-tilted-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+
+.arka-tilted-card {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 22px;
+    overflow: hidden;
+    text-decoration: none;
+    color: var(--arka-text);
+    transform: rotate(var(--arka-tilt, 0deg));
+    transition: transform 0.25s ease;
+}
+
+.arka-tilted-card:hover { transform: rotate(0deg) translateY(-4px); }
+
+.arka-tilted-media {
+    position: relative;
+    width: 100%;
+    height: 280px;
+    aspect-ratio: 4 / 5;
+    overflow: hidden;
+}
+
+.arka-tilted-media img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+.arka-tilted-badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: rgba(255, 255, 255, 0.92);
+    color: var(--arka-accent);
+    font-size: 11px;
+    font-weight: 800;
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+
+.arka-tilted-body { padding: 14px; }
+.arka-tilted-body h3 { margin: 0 0 6px; font-size: 14px; font-weight: 800; }
+.arka-tilted-body p { margin: 0; font-size: 12px; color: var(--arka-muted); line-height: 1.6; }
+
+/* ======================== ROUTINE BUNDLE ======================== */
+.arka-bundle-card {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 28px;
+    padding: 24px;
+    display: grid;
+    grid-template-columns: 1fr 1.2fr;
+    gap: 28px;
+    align-items: center;
+}
+
+.arka-bundle-media {
+    border-radius: 22px;
+    overflow: hidden;
+    width: 100%;
+    height: 320px;
+    aspect-ratio: 4 / 3;
+}
+
+.arka-bundle-media img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    display: block !important;
+}
+
+.arka-eyebrow { display: inline-block; font-size: 12px; font-weight: 800; color: var(--arka-accent); margin-bottom: 8px; }
+.arka-bundle-title { margin: 0 0 8px; font-size: 24px; font-weight: 900; }
+.arka-bundle-sub { margin: 0 0 18px; font-size: 13px; color: var(--arka-muted); line-height: 1.75; }
+.arka-bundle-steps { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+
+.arka-bundle-step {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 10px 12px;
+    border-radius: 14px;
+    border: 1px solid var(--arka-border);
+    background: var(--arka-bg);
+}
+
+.arka-bundle-step img {
+    width: 50px !important;
+    height: 50px !important;
+    max-width: none !important;
+    border-radius: 10px !important;
+    object-fit: cover !important;
+    flex-shrink: 0 !important;
+    display: block !important;
+}
+
+.arka-bundle-step-info { flex: 1; }
+.arka-step-tag { display: block; font-size: 11px; color: var(--arka-accent); font-weight: 700; }
+.arka-bundle-step-price { font-size: 12px; font-weight: 800; }
+
+/* ======================== JOURNAL, REVIEWS, UGC & FAQ ======================== */
+.arka-journal-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+.arka-journal-card { background: var(--arka-surface); border: 1px solid var(--arka-border); border-radius: 20px; overflow: hidden; }
+.arka-journal-thumb { display: block; width: 100%; height: 180px; aspect-ratio: 16 / 10; overflow: hidden; }
+.arka-journal-thumb img { width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important; display: block !important; }
+.arka-journal-body { padding: 14px; }
+.arka-journal-date { font-size: 11px; color: var(--arka-accent); font-weight: 700; }
+.arka-journal-title { margin: 6px 0 8px; font-size: 14px; font-weight: 800; line-height: 1.5; }
+.arka-journal-title a { text-decoration: none; color: inherit; }
+.arka-journal-excerpt { margin: 0; font-size: 12px; color: var(--arka-muted); line-height: 1.7; }
+
+.arka-reviews-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-bottom: 20px; }
+.arka-review-card { background: var(--arka-surface); border: 1px solid var(--arka-border); border-radius: 20px; padding: 18px; }
+.arka-review-stars { color: #F59E0B; font-size: 14px; margin-bottom: 8px; }
+.arka-review-quote { margin: 0 0 12px; font-size: 13px; line-height: 1.8; }
+.arka-review-meta strong { display: block; font-size: 13px; }
+.arka-review-meta span { font-size: 11px; color: var(--arka-muted); }
+.arka-stat-num { font-size: 28px; font-weight: 900; margin-bottom: 6px; }
+
+.arka-ugc-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; }
+.arka-ugc-tile { position: relative; width: 100%; height: 260px; aspect-ratio: 1 / 1; border-radius: 18px; overflow: hidden; }
+.arka-ugc-tile img { width: 100% !important; height: 100% !important; max-width: none !important; object-fit: cover !important; display: block !important; }
+.arka-ugc-handle { position: absolute; bottom: 10px; left: 10px; background: rgba(0, 0, 0, 0.65); color: #fff; padding: 3px 10px; border-radius: 999px; font-size: 11px; }
+
+.arka-faq-list { display: flex; flex-direction: column; gap: 10px; }
+.arka-faq-item { background: var(--arka-surface); border: 1px solid var(--arka-border); border-radius: 16px; overflow: hidden; }
+.arka-faq-trigger { width: 100%; border: none; background: transparent; padding: 16px 20px; display: flex; align-items: center; justify-content: space-between; font-family: inherit; font-size: 14px; font-weight: 800; color: var(--arka-text); cursor: pointer; text-align: right; }
+.arka-faq-panel { display: none; padding: 0 20px 16px; font-size: 13px; line-height: 1.85; color: var(--arka-muted); }
+.arka-faq-item.is-open .arka-faq-panel { display: block; }
+
+/* ======================== STANDARD PAGES, FORMS & NEWSLETTER ======================== */
+.arka-standard-page-wrap,
+.arka-wc-wrapper,
+.arka-wc-archive-wrap,
+.arka-wc-single-wrap { padding: 30px 0 48px; }
+
+.arka-page-hero-box,
+.arka-page-paper,
+.arka-wc-single-paper,
+.arka-form-info-card,
+.arka-form-box-card,
+.arka-page-info-block {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: 24px;
+    padding: 26px;
+}
+
+.arka-page-hero-title { margin: 0 0 10px; font-size: clamp(22px, 2.6vw, 32px); font-weight: 900; }
+.arka-page-hero-lead { margin: 0; font-size: 14px; line-height: 1.85; color: var(--arka-muted); max-width: 720px; }
+.arka-page-blocks-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 16px; margin-top: 20px; }
+.arka-page-info-block h3 { margin: 0 0 8px; font-size: 16px; font-weight: 800; }
+.arka-page-info-block p { margin: 0; font-size: 13px; line-height: 1.8; color: var(--arka-muted); }
+
+.arka-form-layout { display: grid; grid-template-columns: 1fr 1.4fr; gap: 20px; }
+.arka-fields-row { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.arka-field-group { margin-bottom: 14px; }
+.arka-field-group label { display: block; font-size: 12px; font-weight: 800; margin-bottom: 6px; }
+.arka-field-group input,
+.arka-field-group textarea,
+.arka-newsletter-form input[type="text"] {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 14px;
+    border: 1px solid var(--arka-border);
+    background: var(--arka-bg);
+    color: var(--arka-text);
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.arka-newsletter-form { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 12px; }
+.arka-newsletter-form input[type="text"] { flex: 1; min-width: 220px; }
+.arka-form-feedback { margin-top: 12px; font-size: 13px; font-weight: 700; }
+
+/* ======================== FOOTER + REAL TRUST BADGES ======================== */
+.arka-footer { padding: 40px 0 28px; margin-top: 32px; }
+.arka-footer-demo1 { background: #171614; color: #fff; }
+.arka-footer-demo2 .arka-footer-card { background: #4D0A35; color: #fff; border-radius: 30px; padding: 34px; }
+.arka-footer-demo3 { background: #480932; color: #fff; }
+
+.arka-footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1.2fr; gap: 28px; }
+.arka-footer-brand { margin: 0 0 8px; font-size: 22px; font-weight: 900; color: #F472B6; }
+.arka-footer-desc { font-size: 13px; line-height: 1.85; color: rgba(255, 255, 255, 0.8); }
+.arka-footer-meta { display: flex; flex-wrap: wrap; gap: 16px; font-size: 12px; margin-top: 10px; }
+.arka-footer-links ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.arka-footer-links a { color: rgba(255, 255, 255, 0.86); text-decoration: none; font-size: 13px; }
+.arka-footer-links a:hover { color: #FBCFE8; }
+
+.arka-trust-badges-row { display: flex; flex-wrap: wrap; gap: 12px; }
+.arka-trust-badge-tile { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.arka-trust-badge-imgbox {
+    width: 78px;
+    height: 78px;
+    border-radius: 16px;
+    background: #ffffff;
+    padding: 6px;
+    box-sizing: border-box;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.arka-trust-badge-imgbox img {
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    object-fit: contain !important;
+    display: block !important;
+}
+
+.arka-trust-badge-tile span { font-size: 11px; color: rgba(255, 255, 255, 0.85); }
+.arka-footer-bottom { margin-top: 26px; padding-top: 18px; border-top: 1px solid rgba(255, 255, 255, 0.14); text-align: center; font-size: 12px; color: rgba(255, 255, 255, 0.72); }
+
+/* ======================== MODALS, TOAST & DOCK ======================== */
+.arka-mobile-dock {
+    display: none;
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background: var(--arka-surface);
+    border-top: 1px solid var(--arka-border);
+    padding: 10px 16px;
+    justify-content: space-around;
+    z-index: 45;
+}
+
+.arka-mobile-dock a { text-decoration: none; font-size: 12px; font-weight: 800; color: var(--arka-text); }
+.arka-btt-wrap { text-align: center; padding: 14px 0; }
+.arka-btt-btn { border: none; border-radius: 999px; padding: 8px 18px; color: #fff; font-family: inherit; font-size: 12px; font-weight: 800; cursor: pointer; }
+
+.arka-story-modal,
+.arka-qv-modal {
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    background: rgba(15, 10, 14, 0.86);
+    backdrop-filter: blur(10px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+}
+
+.arka-story-modal.is-open,
+.arka-qv-modal.is-open { display: flex; }
+
+.arka-story-stage { position: relative; width: 100%; max-width: 410px; height: 82vh; max-height: 700px; border-radius: 26px; overflow: hidden; background: #140b11; color: #fff; }
+.arka-story-stage img { width: 100% !important; height: 100% !important; object-fit: cover !important; display: block !important; }
+.arka-story-progress-bar { position: absolute; top: 12px; left: 14px; right: 14px; height: 3px; background: rgba(255, 255, 255, 0.3); border-radius: 999px; z-index: 4; overflow: hidden; }
+.arka-story-progress-bar span { display: block; height: 100%; width: 100%; background: #fff; animation: arkaStoryBar 5s linear forwards; }
+@keyframes arkaStoryBar { from { width: 0%; } to { width: 100%; } }
+.arka-story-stage-head { position: absolute; top: 24px; left: 14px; right: 14px; z-index: 4; display: flex; align-items: center; justify-content: space-between; }
+.arka-story-close, .arka-qv-close { width: 34px; height: 34px; border-radius: 999px; border: none; background: rgba(0, 0, 0, 0.55); color: #fff; font-size: 20px; cursor: pointer; }
+.arka-story-caption-box { position: absolute; bottom: 0; left: 0; right: 0; padding: 24px; background: linear-gradient(0deg, rgba(0, 0, 0, 0.88) 0%, transparent 100%); z-index: 4; }
+.arka-story-kicker { display: inline-block; font-size: 11px; color: #FBCFE8; font-weight: 800; }
+.arka-story-caption-box h3 { margin: 6px 0; font-size: 18px; color: #fff; }
+.arka-story-caption-box p { margin: 0 0 14px; font-size: 12px; opacity: 0.9; color: #fff; }
+.arka-story-cta-btn { display: inline-block; background: #fff; color: #171614; padding: 9px 18px; border-radius: 999px; font-size: 12px; font-weight: 800; text-decoration: none; }
+.arka-story-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 999px; border: none; background: rgba(255, 255, 255, 0.25); color: #fff; font-size: 20px; cursor: pointer; z-index: 5; }
+.arka-story-prev { right: 10px; }
+.arka-story-next { left: 10px; }
+
+.arka-qv-card { position: relative; background: var(--arka-surface); color: var(--arka-text); width: 100%; max-width: 760px; border-radius: 26px; padding: 24px; box-sizing: border-box; }
+.arka-qv-close { position: absolute; top: 14px; left: 14px; }
+.arka-qv-grid { display: grid; grid-template-columns: 1fr 1.2fr; gap: 20px; align-items: center; }
+.arka-qv-imgwrap { width: 100%; height: 280px; border-radius: 18px; overflow: hidden; }
+.arka-qv-imgwrap img { width: 100% !important; height: 100% !important; object-fit: cover !important; display: block !important; }
+.arka-qv-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+
+.arka-toast { position: fixed; bottom: 24px; left: 50%; transform: translateX(-50%) translateY(24px); background: #171614; color: #fff; padding: 10px 20px; border-radius: 999px; font-size: 12px; font-weight: 700; opacity: 0; pointer-events: none; transition: all 0.25s ease; z-index: 100000; }
+.arka-toast.is-visible { opacity: 1; transform: translateX(-50%) translateY(0); }
+
+/* ======================== PERSONALIZED WOOCOMMERCE CART, CHECKOUT & ACCOUNT ======================== */
+.arka-wc-stepbar {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: var(--arka-radius);
+    padding: 18px 22px;
+    margin-bottom: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.arka-wc-stepbar-brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    flex-wrap: wrap;
+}
+
+.arka-wc-stepbar-tag {
+    background: var(--arka-accent);
+    color: #fff;
+    padding: 5px 14px;
+    border-radius: 999px;
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.arka-wc-stepbar-sub {
+    font-size: 12px;
+    color: var(--arka-muted);
+    font-weight: 600;
+}
+
+.arka-wc-steps-list {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.arka-wc-step-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1px solid var(--arka-border);
+    background: var(--arka-bg);
+    color: var(--arka-muted);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.arka-wc-step-item.is-active {
+    background: var(--arka-accent);
+    color: #fff;
+    border-color: transparent;
+}
+
+.arka-wc-step-item.is-done {
+    color: var(--arka-accent);
+    border-color: var(--arka-accent);
+}
+
+.arka-wc-step-num {
+    width: 20px;
+    height: 20px;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.24);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 11px;
+    font-weight: 900;
+}
+
+.arka-wc-freeship-box {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: var(--arka-radius);
+    padding: 14px 20px;
+    margin-bottom: 22px;
+}
+
+.arka-wc-freeship-text {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    font-size: 13px;
+    margin-bottom: 8px;
+}
+
+.arka-wc-freeship-track {
+    width: 100%;
+    height: 8px;
+    border-radius: 999px;
+    background: rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+}
+
+body.d2-dark .arka-wc-freeship-track {
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.arka-wc-freeship-fill {
+    height: 100%;
+    border-radius: 999px;
+    background: linear-gradient(270deg, var(--arka-accent), #F472B6);
+    transition: width 0.35s ease;
+}
+
+/* Cart & Checkout 2-Column Grids */
+.arka-wc-cart-grid,
+.arka-wc-checkout-grid {
+    display: grid;
+    grid-template-columns: 1.55fr 1fr;
+    gap: 22px;
+    align-items: start;
+}
+
+.arka-wc-cart-items-col,
+.arka-cart-collaterals-card,
+.arka-checkout-card,
+.arka-wc-empty-card,
+.arka-wc-thankyou-card,
+.arka-wc-account-nav-col,
+.arka-wc-account-content-col {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: var(--arka-radius);
+    padding: 24px;
+    box-sizing: border-box;
+    box-shadow: 0 10px 28px -18px rgba(0, 0, 0, 0.12);
+}
+
+.arka-wc-cart-summary-col,
+.arka-wc-checkout-summary-col {
+    position: sticky;
+    top: 90px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.arka-wc-panel-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+    border-bottom: 1px solid var(--arka-border);
+}
+
+.arka-wc-panel-title {
+    margin: 0;
+    font-size: 17px;
+    font-weight: 900;
+    color: var(--arka-text);
+}
+
+.arka-wc-continue-link {
+    text-decoration: none;
+    color: var(--arka-accent);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+/* Cart Table & Quantity Controls */
+.arka-cart-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 0 !important;
+}
+
+.arka-cart-table th {
+    font-size: 12px;
+    font-weight: 800;
+    color: var(--arka-muted);
+    padding: 10px 8px;
+    text-align: right;
+    border-bottom: 1px solid var(--arka-border);
+}
+
+.arka-cart-table td {
+    padding: 14px 8px;
+    vertical-align: middle;
+    border-bottom: 1px solid var(--arka-border);
+    font-size: 13px;
+}
+
+.arka-cart-remove {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    background: rgba(200, 30, 61, 0.08);
+    color: var(--arka-accent) !important;
+    text-decoration: none;
+    font-size: 17px;
+    font-weight: 800;
+}
+
+.arka-cart-thumb-link img {
+    width: 68px !important;
+    height: 68px !important;
+    max-width: none !important;
+    object-fit: cover !important;
+    border-radius: 14px !important;
+    border: 1px solid var(--arka-border);
+    display: block !important;
+}
+
+.arka-cart-item-name {
+    color: var(--arka-text);
+    text-decoration: none;
+    font-weight: 800;
+    line-height: 1.5;
+}
+
+.arka-qty-control {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid var(--arka-border);
+    border-radius: 999px;
+    background: var(--arka-bg);
+    padding: 2px;
+    gap: 2px;
+}
+
+.arka-qty-btn {
+    width: 28px;
+    height: 28px;
+    border-radius: 999px;
+    border: none;
+    background: var(--arka-surface);
+    color: var(--arka-text);
+    font-size: 15px;
+    font-weight: 900;
+    cursor: pointer;
+    line-height: 1;
+}
+
+.arka-qty-control input.qty {
+    width: 38px !important;
+    border: none !important;
+    background: transparent !important;
+    text-align: center;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 800;
+    color: var(--arka-text);
+    padding: 0 !important;
+    -moz-appearance: textfield;
+}
+
+.arka-cart-actions-row {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding-top: 8px;
+}
+
+.arka-coupon-box {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+}
+
+.arka-coupon-box #coupon_code {
+    min-width: 190px;
+    border-radius: 14px;
+    border: 1px solid var(--arka-border);
+    background: var(--arka-bg);
+    color: var(--arka-text);
+    padding: 10px 14px;
+    font-family: inherit;
+    font-size: 12px;
+}
+
+.arka-coupon-suggest-chip {
+    border: 1px dashed var(--arka-accent);
+    background: rgba(225, 29, 108, 0.06);
+    color: var(--arka-accent);
+    padding: 8px 14px;
+    border-radius: 999px;
+    font-family: inherit;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.arka-cart-collaterals-card .cart_totals h2 {
+    margin: 0 0 14px;
+    font-size: 16px;
+    font-weight: 900;
+}
+
+.arka-cart-collaterals-card table.shop_table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 16px;
+}
+
+.arka-cart-collaterals-card table.shop_table th,
+.arka-cart-collaterals-card table.shop_table td {
+    padding: 10px 0;
+    border-bottom: 1px solid var(--arka-border);
+    font-size: 13px;
+    text-align: right;
+}
+
+.arka-cart-collaterals-card table.shop_table td {
+    text-align: left;
+    font-weight: 800;
+}
+
+.arka-cart-collaterals-card .checkout-button,
+.woocommerce-checkout #place_order,
+.arka-wc-single-paper .single_add_to_cart_button {
+    width: 100%;
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    background: var(--arka-accent) !important;
+    color: #fff !important;
+    border: none !important;
+    border-radius: 999px !important;
+    padding: 13px 22px !important;
+    font-family: inherit;
+    font-size: 14px !important;
+    font-weight: 900 !important;
+    text-decoration: none;
+    cursor: pointer;
+    box-shadow: 0 12px 24px -12px rgba(200, 30, 61, 0.45);
+}
+
+/* Checkout Form & Trust Badges */
+.arka-wc-checkout-form .form-row {
+    margin-bottom: 14px;
+}
+
+.arka-wc-checkout-form label {
+    display: block;
+    font-size: 12px;
+    font-weight: 800;
+    margin-bottom: 6px;
+    color: var(--arka-text);
+}
+
+.arka-wc-checkout-form input.input-text,
+.arka-wc-checkout-form select,
+.arka-wc-checkout-form textarea {
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 14px;
+    border: 1px solid var(--arka-border);
+    background: var(--arka-bg);
+    color: var(--arka-text);
+    padding: 11px 14px;
+    font-family: inherit;
+    font-size: 13px;
+}
+
+.woocommerce-checkout #payment {
+    background: var(--arka-bg) !important;
+    border: 1px solid var(--arka-border);
+    border-radius: 18px !important;
+    padding: 14px;
+    margin-top: 14px;
+}
+
+.woocommerce-checkout #payment ul.payment_methods {
+    list-style: none;
+    margin: 0 0 14px;
+    padding: 0;
+    border-bottom: 1px solid var(--arka-border);
+}
+
+.woocommerce-checkout #payment .payment_box {
+    background: var(--arka-surface) !important;
+    border-radius: 12px;
+    padding: 10px 12px;
+    font-size: 12px;
+    color: var(--arka-muted);
+}
+
+.arka-checkout-trust-wrap {
+    background: var(--arka-surface);
+    border: 1px solid var(--arka-border);
+    border-radius: var(--arka-radius);
+    padding: 16px;
+    margin-top: 14px;
+}
+
+.arka-checkout-trust-note {
+    margin: 0 0 12px;
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--arka-muted);
+    text-align: center;
+}
+
+.arka-checkout-trust-row {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 10px;
+}
+
+.arka-checkout-trust-tile {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 6px;
+    background: var(--arka-bg);
+    border-radius: 14px;
+    padding: 10px 8px;
+}
+
+.arka-checkout-trust-tile img {
+    width: 56px !important;
+    height: 56px !important;
+    max-width: none !important;
+    object-fit: contain !important;
+    border-radius: 10px;
+    background: #fff;
+    padding: 4px;
+}
+
+.arka-checkout-trust-tile span {
+    font-size: 10px;
+    font-weight: 800;
+    color: var(--arka-text);
+}
+
+/* Empty Cart, Mini-Cart, Thank You & My Account */
+.arka-wc-empty-card {
+    text-align: center;
+    padding: 48px 24px;
+    max-width: 680px;
+    margin: 0 auto;
+}
+
+.arka-wc-empty-icon {
+    font-size: 46px;
+    margin-bottom: 12px;
+}
+
+.arka-wc-empty-card h2 {
+    margin: 0 0 10px;
+    font-size: 22px;
+    font-weight: 900;
+}
+
+.arka-wc-empty-card p {
+    margin: 0 0 20px;
+    font-size: 13px;
+    color: var(--arka-muted);
+    line-height: 1.85;
+}
+
+.arka-mini-cart-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 10px;
+}
+
+.arka-mini-cart-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--arka-border);
+}
+
+.arka-mini-cart-link {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--arka-text);
+    font-size: 12px;
+    font-weight: 800;
+}
+
+.arka-mini-cart-link img {
+    width: 46px !important;
+    height: 46px !important;
+    object-fit: cover !important;
+    border-radius: 10px !important;
+}
+
+.arka-mini-cart-total {
+    display: flex;
+    justify-content: space-between;
+    padding: 12px 0;
+    font-size: 14px;
+}
+
+.arka-mini-cart-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+}
+
+.arka-wc-thankyou-head {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.arka-thankyou-check {
+    display: inline-flex;
+    width: 54px;
+    height: 54px;
+    border-radius: 999px;
+    background: #10B981;
+    color: #fff;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    font-weight: 900;
+    margin-bottom: 10px;
+}
+
+.arka-order-summary-grid {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 12px;
+}
+
+.arka-order-summary-grid li {
+    background: var(--arka-bg);
+    border: 1px solid var(--arka-border);
+    border-radius: 16px;
+    padding: 14px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.arka-order-summary-grid span {
+    font-size: 11px;
+    color: var(--arka-muted);
+}
+
+.arka-wc-account-shell {
+    display: grid;
+    grid-template-columns: 260px 1fr;
+    gap: 20px;
+    align-items: start;
+}
+
+.woocommerce-MyAccount-navigation ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: grid;
+    gap: 8px;
+}
+
+.woocommerce-MyAccount-navigation ul li a {
+    display: block;
+    padding: 10px 14px;
+    border-radius: 14px;
+    text-decoration: none;
+    color: var(--arka-text);
+    font-size: 13px;
+    font-weight: 700;
+    background: var(--arka-bg);
+}
+
+.woocommerce-MyAccount-navigation ul li.is-active a {
+    background: var(--arka-accent);
+    color: #fff;
+}
+
+/* Per-Demo Personalized Surfaces */
+.arka-wc-surface-demo1 .arka-wc-cart-items-col,
+.arka-wc-surface-demo1 .arka-cart-collaterals-card,
+.arka-wc-surface-demo1 .arka-checkout-card {
+    border-radius: 16px;
+    border-top: 3px solid #C81E3D;
+}
+
+.arka-wc-surface-demo2 .arka-wc-cart-items-col,
+.arka-wc-surface-demo2 .arka-cart-collaterals-card,
+.arka-wc-surface-demo2 .arka-checkout-card {
+    border-radius: 26px;
+    box-shadow: 0 16px 34px -18px rgba(225, 29, 108, 0.2);
+}
+
+.arka-wc-surface-demo3 .arka-wc-cart-items-col,
+.arka-wc-surface-demo3 .arka-cart-collaterals-card,
+.arka-wc-surface-demo3 .arka-checkout-card,
+.arka-wc-surface-demo3.arka-wc-empty-card,
+.arka-wc-surface-demo3.arka-wc-thankyou-card {
+    background: rgba(255, 255, 255, 0.8);
+    backdrop-filter: blur(18px) saturate(145%);
+    -webkit-backdrop-filter: blur(18px) saturate(145%);
+    border: 1px solid rgba(184, 21, 107, 0.14);
+    border-radius: 26px;
+    box-shadow: 0 16px 36px -16px rgba(184, 21, 107, 0.14);
+}
+
+/* Single Product Page Clean Paper */
+.arka-wc-single-paper .woocommerce-product-gallery img {
+    border-radius: 20px;
+}
+
+.arka-wc-single-paper .woocommerce-tabs {
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid var(--arka-border);
+}
+
+.arka-wc-single-paper .woocommerce-tabs ul.tabs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 0 0 16px;
+}
+
+.arka-wc-single-paper .woocommerce-tabs ul.tabs li a {
+    display: inline-block;
+    padding: 8px 18px;
+    border-radius: 999px;
+    background: var(--arka-bg);
+    color: var(--arka-text);
+    text-decoration: none;
+    font-size: 13px;
+    font-weight: 800;
+}
+
+.arka-wc-single-paper .woocommerce-tabs ul.tabs li.active a {
+    background: var(--arka-accent);
+    color: #fff;
+}
+
+/* ======================== RESPONSIVE BREAKPOINTS ======================== */
+@media (max-width: 1024px) {
+    .arka-hero-split-grid,
+    .arka-bundle-card,
+    .arka-footer-grid,
+    .arka-form-layout,
+    .arka-dual-promos-grid,
+    .arka-fragrance-banner,
+    .arka-wc-cart-grid,
+    .arka-wc-checkout-grid,
+    .arka-wc-account-shell {
+        grid-template-columns: 1fr;
+        flex-direction: column;
+    }
+
+    .arka-wc-cart-summary-col,
+    .arka-wc-checkout-summary-col {
+        position: static;
+    }
+
+    .arka-order-summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .arka-pinkoff-curved_pink .arka-pinkoff-box,
+    .arka-pinkoff-full_magenta .arka-pinkoff-box {
+        flex-direction: column;
+    }
+
+    .arka-pinkoff-aside { width: 100%; flex-direction: row; justify-content: space-between; text-align: right; }
+    .arka-cat-discovery-grid, .arka-cols-4, .arka-cols-5, .arka-tilted-grid, .arka-journal-grid, .arka-ugc-grid, .arka-concerns-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .arka-quick-icons-grid, .arka-brands-grid, .arka-reviews-grid, .arka-page-blocks-grid, .arka-trust-strip-wrap { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 767px) {
+    .arka-hd-row1 { flex-wrap: wrap; }
+    .arka-hd-search { order: 3; max-width: 100%; flex-basis: 100%; }
+    .arka-mobile-dock { display: flex; }
+    .arka-qv-grid, .arka-fields-row, .arka-reviews-grid, .arka-page-blocks-grid, .arka-trust-strip-wrap, .arka-order-summary-grid { grid-template-columns: 1fr; }
+    .arka-header-rounded { border-radius: 20px; margin: 8px 10px 0; }
+    .arka-cart-table thead { display: none; }
+    .arka-cart-table,
+    .arka-cart-table tbody,
+    .arka-cart-table tr,
+    .arka-cart-table td { display: block; width: 100%; box-sizing: border-box; }
+    .arka-cart-table tr { padding: 12px 0; border-bottom: 1px solid var(--arka-border); }
+    .arka-cart-table td { border: none; padding: 6px 0; display: flex; justify-content: space-between; align-items: center; }
+    .arka-cart-table td[data-title]::before { content: attr(data-title); font-size: 11px; font-weight: 800; color: var(--arka-muted); }
+}
+
+@media (max-width: 480px) {
+    .arka-cols-4, .arka-cols-3, .arka-cols-2, .arka-tilted-grid, .arka-journal-grid, .arka-concerns-grid { grid-template-columns: 1fr; }
+}
